@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+:root{--red:#7d1f14;--dark:#40100a;--gold:#dcb56e;--ochre:#cc994d;--parch:#f2e8d2;--ink:#30210f}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(160deg,var(--red),var(--dark));color:var(--parch);font:19px/1.55 'EB Garamond',Georgia,serif;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:48px 22px 64px}
+header{text-align:center;margin-bottom:28px}
+header img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+h1{font-family:Cinzel,serif;font-weight:800;letter-spacing:.12em;color:var(--gold);margin:18px 0 4px;font-size:34px}
+.sub{font-style:italic;opacity:.9;margin:0}
+.meander{height:12px;width:260px;margin:14px auto 0;background:repeating-linear-gradient(90deg,var(--gold) 0 3px,transparent 3px 12px);opacity:.7;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.card{background:var(--parch);color:var(--ink);border-radius:6px;padding:22px 26px;margin:18px 0;box-shadow:0 8px 22px rgba(0,0,0,.35);outline:1px solid rgba(204,153,77,.6);outline-offset:-6px}
+h2{font-family:Cinzel,serif;color:var(--red);font-size:20px;letter-spacing:.06em;margin:0 0 8px}
+h3{font-family:Cinzel,serif;color:var(--red);font-size:16px;margin:18px 0 4px}
+a{color:var(--red);font-weight:600}
+nav{text-align:center;margin:8px 0 0;font-family:Cinzel,serif;font-size:14px;letter-spacing:.08em}
+nav a{color:var(--gold);margin:0 10px;text-decoration:none}
+footer{text-align:center;font-size:15px;opacity:.7;margin-top:32px}
+.lang{font-family:Cinzel,serif;font-size:13px;color:var(--ochre);letter-spacing:.1em}
